@@ -1,1 +1,0 @@
-# claude-access-athena
